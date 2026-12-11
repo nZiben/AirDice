@@ -1,23 +1,62 @@
-# AirDice
+<p align="center">
+  <img src="AirDice/Assets.xcassets/AppIcon.appiconset/AirDice.png" width="104" alt="AirDice app icon">
+</p>
 
-AirDice is an offline SwiftUI game for iPhone and iPad on iOS 17 and later. The first-launch sheet offers AirPods, device motion, or tap-to-roll. Reopen it from the motion status below the AirDice title. Shake a motion-compatible earbud in your hand for as long as you like, then hold it still briefly to roll. The on-screen models follow the active earbud’s full rotation while you shake. When you stop, the animation starts from the last measured orientation. Each die uses a separate uniform draw from Swift’s system random number generator. The animation settles on those values regardless of how the earbud lands.
+<h1 align="center">AirDice</h1>
 
-| Mode | Play |
+<p align="center">
+  <strong>Shake an AirPod to roll 3D dice.</strong><br>
+  An offline dice tray for iPhone and iPad, with motion controls and tap-to-roll.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-17%2B-222b37?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="iOS and iPadOS 17 or later">
+  <img src="https://img.shields.io/badge/Swift-SwiftUI-e85d39?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="Swift and SwiftUI">
+  <img src="https://img.shields.io/badge/Gameplay-offline-287762?style=flat-square" alt="Offline gameplay">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-free%20redistribution-477276?style=flat-square" alt="License permits free redistribution"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/nZiben/AirDice/releases/latest"><strong>Download the source</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#install-on-iphone">Install on iPhone</a>
+  &nbsp;·&nbsp;
+  <a href="HARDWARE.md">AirPods compatibility</a>
+</p>
+
+<p align="center">
+  <img src="AppStore/Screenshots/iPhone/02-classic-result.png" width="230" alt="Classic roll showing two six-sided dice and their total">
+  &nbsp;
+  <img src="AppStore/Screenshots/iPhone/03-rpg-result.png" width="230" alt="RPG roll showing a D20 and a D6">
+</p>
+
+## Install on iPhone
+
+The [GitHub release](https://github.com/nZiben/AirDice/releases/latest) contains the source project. Build and sign it on a Mac using Xcode and your own Apple Account. A free Personal Team works for personal testing.
+
+1. Download **Source code (zip)** under **Assets** and unzip it. Open `AirDice.xcodeproj` in Xcode.
+2. Sign in under **Xcode → Settings → Accounts**. In the **AirDice** target, open **Signing & Capabilities**, enable **Automatically manage signing**, and choose your **Personal Team** or developer team. If Xcode reports that the bundle identifier is unavailable, choose a unique one.
+3. Connect and unlock your iPhone, confirm **Trust This Computer** if prompted, and select your phone as the run destination in Xcode.
+4. Enable **Developer Mode** on the phone if prompted. Press **Run** in Xcode to build and install AirDice.
+
+With a free Personal Team, the device provisioning profile expires after seven days. Run the project again in Xcode to renew the installation. [Apple’s device setup guide](https://developer.apple.com/documentation/xcode/running-your-app-on-simulated-or-physical-devices) · [Personal Team limits](https://developer.apple.com/help/account/basics/about-your-developer-account/)
+
+## Play
+
+On first launch, choose **Use AirPods**, **Use device motion**, or **Roll by tapping**. You can reopen motion setup from the status under the AirDice title. Gently shake the active earbud in your hand, then hold it still. The on-screen model follows its rotation and the animation settles on a uniformly drawn result for each die.
+
+| Mode | How it plays |
 | --- | --- |
-| Classic Dice | Roll one or two D6. The board shows each value and the total. |
-| Duel | Two named players alternate rolling two D6. Higher total wins the round. Ties replay. First to three wins takes the duel. |
-| RPG Dice | Build a pool of up to six D4, D6, D8, D10, D12, D20, or D100 dice. The D100 appears as a numbered percentile token. |
-| D-Side | Add your options in game setup. A gesture or tap chooses one with equal probability. |
+| 🎲 **Classic** | Roll one or two D6 and see each value and the total. |
+| 🏆 **Duel** | Take turns rolling two D6. Higher total wins the round. Ties replay. First to three wins takes the duel. |
+| 🐉 **RPG** | Mix up to six D4, D6, D8, D10, D12, D20, or D100 dice. The D100 appears as a numbered percentile token. |
+| ✨ **D-Side** | Enter your own options and pick one at random with a shake or tap. |
 
-Open the gear for sound, haptics, sensitivity, or calibration. You hear a rattle while shaking, an impact when the roll starts, and a cue when the result appears. AirDice holds its speaker route while it’s open with sounds enabled, including in Silent Mode. Turn off **Sound effects** in AirDice to mute them. The waveform opens live motion diagnostics. The 3D board uses programmatically modeled earbuds and dice. Reduced Motion uses a short dissolve, and VoiceOver announces the result. Preferences, player names, and options are stored locally. Calibration sets a neutral pose and records stillness thresholds for the active source for the current session. After a gap or a switch between earbuds, tracking resumes from the last displayed pose.
+Open Settings to adjust sound, haptics, shake sensitivity, or motion calibration. Roll sounds play through the device speaker. The waveform button opens live diagnostics. Reduce Motion uses a short dissolve, and VoiceOver announces the result. Preferences, player names, and decision options stay on the device.
 
-## Build and run
+## Build and test
 
-1. Open `AirDice.xcodeproj` with Xcode 16 or later and select the shared **AirDice** scheme.
-2. To run in Simulator, select an installed iOS device runtime and press **Run**. Use **Tap to roll** or **Simulate AirPods shake**. The Simulator provider is labeled in the UI and drives the production gesture detector.
-3. To install on an iPhone, use a version of Xcode that supports the connected device’s iOS version. Select your signing team in the AirDice target’s **Signing & Capabilities**, choose the device, and press **Run**. Enable Developer Mode on the iPhone if prompted. Change the bundle identifier if required by your signing team.
-
-No packages, server, account, network permission, or paid APIs are required to run the app. The Xcode signing account is for installing a development build on a device.
+Open the shared **AirDice** scheme with Xcode 16 or later. Select an installed iOS Simulator runtime and press **Run**. Use **Tap to roll** to try the board, or **Simulate shake** to exercise the motion detector through the labeled Simulator provider. For hardware testing, use an Xcode version that supports the connected device’s iOS version.
 
 Run the engine tests from the repository root with Swift 6:
 
