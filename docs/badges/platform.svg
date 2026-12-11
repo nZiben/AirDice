@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="147" height="28" viewBox="0 0 147 28" role="img">
+  <title>iOS and iPadOS 17 or later</title>
+  <rect x=".5" y=".5" width="146" height="27" rx="7" fill="#192534" stroke="#394d61"/>
+  <path d="M12 7h6a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1zm2 11h2" fill="none" stroke="#a9c7eb" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="27" y="18" fill="#f3f6fb" font-family="system-ui,sans-serif" font-size="12" font-weight="600">iOS / iPadOS 17+</text>
+</svg>

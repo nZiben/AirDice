@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="153" height="28" viewBox="0 0 153 28" role="img">
+  <title>Free redistribution under the AirDice License</title>
+  <rect x=".5" y=".5" width="152" height="27" rx="7" fill="#192534" stroke="#394d61"/>
+  <path d="M9 10v5l6 6 6-6-6-6h-5a1 1 0 0 0-1 1zm3 2h.01" fill="none" stroke="#c2fa8a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="27" y="18" fill="#f3f6fb" font-family="system-ui,sans-serif" font-size="12" font-weight="600">Free redistribution</text>
+</svg>

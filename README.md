@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-17%2B-222b37?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="iOS and iPadOS 17 or later">
-  <img src="https://img.shields.io/badge/Swift-SwiftUI-e85d39?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="Swift and SwiftUI">
-  <img src="https://img.shields.io/badge/Gameplay-offline-287762?style=flat-square" alt="Offline gameplay">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-free%20redistribution-477276?style=flat-square" alt="License permits free redistribution"></a>
+  <img src="docs/badges/platform.svg" alt="iOS and iPadOS 17 or later">
+  <img src="docs/badges/swiftui.svg" alt="Built with SwiftUI">
+  <img src="docs/badges/offline.svg" alt="Offline gameplay">
+  <a href="LICENSE"><img src="docs/badges/license.svg" alt="License permits free redistribution"></a>
 </p>
 
 <p align="center">
