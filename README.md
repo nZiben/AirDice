@@ -21,13 +21,27 @@
   &nbsp;·&nbsp;
   <a href="#install-on-iphone">Install on iPhone</a>
   &nbsp;·&nbsp;
+  <a href="#motion-demo">Watch the motion demo</a>
+  &nbsp;·&nbsp;
   <a href="HARDWARE.md">AirPods compatibility</a>
 </p>
 
 <p align="center">
-  <img src="AppStore/Screenshots/iPhone/02-classic-result.png" width="230" alt="Classic roll showing two six-sided dice and their total">
+  <img src="AppStore/Screenshots/iPhone/01-classic-board.png" width="210" alt="Classic board with two 3D earbud models ready to roll">
   &nbsp;
-  <img src="AppStore/Screenshots/iPhone/03-rpg-result.png" width="230" alt="RPG roll showing a D20 and a D6">
+  <img src="AppStore/Screenshots/iPhone/02-classic-result.png" width="210" alt="Classic roll showing two six-sided dice and their total">
+  &nbsp;
+  <img src="AppStore/Screenshots/iPhone/03-rpg-result.png" width="210" alt="RPG roll showing a D20 and a D6">
+</p>
+
+## Motion demo
+
+<p align="center">
+  <img src="docs/media/airdice-motion.gif" width="380" alt="Motion setup enables AirPods input in the Simulator. Two earbud models rotate, then turn into dice that land and reveal their values and total.">
+</p>
+
+<p align="center">
+  <em>Recorded in the iOS Simulator with simulated motion. The earbuds rotate while shaking, then turn into dice and reveal the roll once the motion stops.</em>
 </p>
 
 ## Install on iPhone
