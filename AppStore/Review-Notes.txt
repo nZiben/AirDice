@@ -1,0 +1,9 @@
+AirDice is an offline 3D dice and decision app for iPhone and iPad. No account or external service is required.
+
+To review without headphones, choose Roll by tapping in the first-launch Motion setup sheet, then tap Tap to roll. In RPG, use the sliders icon to choose dice. In D-Side, use the sliders icon to enter options. Duel is local play for two people on one device.
+
+For the optional earbud interaction, pair compatible AirPods and choose Use AirPods in Motion setup. Tap the motion status below the AirDice title to reopen setup. Allow Motion & Fitness if iOS asks. The sheet shows the active earbud. Tap Done, gently shake that earbud in your hand, then hold it still until the roll starts. If motion stops while the earbud is out of the ear, turn off Automatic Ear Detection in the AirPods settings and retry. A single active earbud supplies motion for the board.
+
+The app uses Apple's public Core Motion framework for the connected earbud and the device's built-in motion sensor. Motion processing takes place on the device. Preferences and options are stored locally.
+
+Development testing used an iPhone 16 Pro Max running iOS 18.5. The owner confirmed a successful hands-on AirPods test.

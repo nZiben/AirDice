@@ -1,0 +1,91 @@
+:root {
+  color-scheme: dark;
+  color: #f1f5f8;
+  background: #0b1420;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  --accent: #c2fa8a;
+}
+
+body {
+  margin: 0;
+}
+
+header,
+main {
+  width: min(42rem, calc(100% - 2.5rem));
+  margin-inline: auto;
+}
+
+header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  padding-block: 1.4rem;
+  border-bottom: 1px solid #2b3b4d;
+}
+
+nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.18em;
+}
+
+.brand {
+  color: inherit;
+  font-size: 1.3rem;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+[aria-current="page"] {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+main {
+  padding-block: 2.5rem 4rem;
+}
+
+h1,
+h2 {
+  line-height: 1.18;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.1rem, 6vw, 3.4rem);
+  letter-spacing: -0.045em;
+}
+
+h2 {
+  font-size: 1.25rem;
+}
+
+.intro {
+  color: #c2cdd7;
+  font-size: 1.125rem;
+}
+
+section {
+  margin-block: 2.1rem;
+}
+
+ol {
+  padding-inline-start: 1.4rem;
+}
+
+li + li {
+  margin-top: 0.55rem;
+}
